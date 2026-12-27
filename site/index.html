@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Japan Trains</title>
+<meta name="claude:search" content="A map of every passenger railway line in Japan, coloured by service status, beside a panel for disruptions, lines, stations, operators, a route check and a guide to Japanese service notices. White land on an indigo sea in the style of a station sign. Also known as a train delay map or rail status board.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Live disruption map of Japan's railways, with every line, station and operator, a route check and a guide to service notices.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<link rel="preload" href="data/network.json" as="fetch" crossorigin>
+</head>
+<body>
+<header>
+  <a class="brand" href="#/"><b>Japan Trains</b><span lang="ja">にほんの鉄道</span><i></i></a>
+  <nav aria-label="Main"><a href="#/">Status</a><a href="#/lines">Lines</a><a href="#/stations">Stations</a><a href="#/route">Route check</a><a href="#/operators">Operators</a><a href="#/guide">Guide</a></nav>
+  <span id="fresh" role="status"></span>
+</header>
+<main>
+  <div id="panel" tabindex="-1"><h1>Loading lines…</h1></div>
+  <div id="map">
+    <canvas tabindex="0" role="img" aria-label="Map of Japan's railway lines coloured by service status. Every line is also in the Lines list."></canvas>
+    <div class="tip" hidden></div>
+    <div id="regions" role="group" aria-label="Go to region"></div>
+    <div class="zoom"><button id="in" aria-label="Zoom in">+</button><button id="out-z" aria-label="Zoom out">−</button></div>
+    <div class="scale" aria-hidden="true"></div>
+    <a class="attr" href="#/guide">Map data and credits</a>
+  </div>
+</main>
+<template id="guide">
+  <h1>Guide</h1>
+  <h2>What the notices mean</h2>
+  <table><tr><th>On the sign</th><th>Meaning</th></tr>
+  <tr><td><b lang="ja">運転見合わせ</b><small>unten miawase</small></td><td>Service is suspended. Trains are not running for now.</td></tr>
+  <tr><td><b lang="ja">運休</b><small>unkyū</small></td><td>Cancelled. That train, section or line will not run.</td></tr>
+  <tr><td><b lang="ja">遅延・遅れ</b><small>chien, okure</small></td><td>Trains are running late.</td></tr>
+  <tr><td><b lang="ja">直通運転中止</b><small>chokutsū unten chūshi</small></td><td>Through trains to another line have stopped. Change where the lines meet.</td></tr>
+  <tr><td><b lang="ja">計画運休</b><small>keikaku unkyū</small></td><td>A shutdown announced ahead of time, usually for a typhoon or heavy snow.</td></tr>
+  <tr><td><b lang="ja">運転再開</b><small>unten saikai</small></td><td>Service has restarted. Expect delays for a while.</td></tr>
+  <tr><td><b lang="ja">振替輸送</b><small>furikae yusō</small></td><td>Your ticket is accepted on other named lines at no extra cost.</td></tr>
+  <tr><td><b lang="ja">平常運転</b><small>heijō unten</small></td><td>Normal service.</td></tr></table>
+  <h2>When your train stops</h2>
+  <ol>
+    <li><b>Look for 振替輸送.</b> If substitute transport is running, staff will direct you to other lines. It normally covers paper tickets and commuter passes, not pay-as-you-go IC balance.</li>
+    <li><b>Before going through the gate, check the route.</b> Once you tap in with an IC card you pay for the route you actually take.</li>
+    <li><b>Ask staff about refunds</b> before you leave the station if you hold a reserved seat or limited express ticket for a cancelled or very late train. Keep the ticket.</li>
+    <li><b>Ask for a delay certificate</b> (<span lang="ja">遅延証明書</span>, chien shōmeisho) if you need proof for work or a tour booking. Many operators also publish them online.</li>
+  </ol>
+  <h2>Useful numbers and services</h2>
+  <ul class="plain"><li><b>110</b> police, <b>119</b> fire and ambulance</li>
+  <li><b>050-3816-2787</b> Japan Visitor Hotline (JNTO), 24 hours, in English</li>
+  <li><a href="https://www.jma.go.jp/bosai/en_risk/" target="_blank" rel="noopener">Japan Meteorological Agency risk maps</a> for heavy rain, snow and typhoons</li></ul>
+</template>
+<template id="credits">
+  <h2>Credits</h2>
+  <ul class="plain">
+    <li>Railway lines and stations: processed from <span lang="ja">国土数値情報（鉄道データ）</span>, Ministry of Land, Infrastructure, Transport and Tourism.</li>
+    <li>Prefecture boundaries: processed from <span lang="ja">国土数値情報（行政区域データ）</span> 2025, MLIT, CC BY 4.0, via japan-choropleth.</li>
+    <li>English station names: © OpenStreetMap contributors, ODbL.</li>
+    <li>Neighbouring coastline: Natural Earth.</li>
+  </ul>
+  <p>This is an independent site and is not run by any railway. For travel decisions, the operator's own notice always wins.</p>
+</template>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

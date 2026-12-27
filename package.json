@@ -1,0 +1,19 @@
+{
+  "name": "japan-trains",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Live disruption map and one-stop guide to every railway line in Japan",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build:base": "node scripts/build-base.mjs",
+    "build:network": "node scripts/build-network.mjs",
+    "status": "node scripts/fetch-status.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "japan-choropleth": "0.1.0",
+    "world-atlas": "2.0.2"
+  }
+}
