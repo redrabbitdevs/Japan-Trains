@@ -2,12 +2,14 @@
 //
 //   ODPT_KEY   optional consumer key from https://developer.odpt.org/ (free).
 //              Without it only operators on ODPT's public endpoint are read (Toei).
+//   Status pages of operators with no open feed are read by operator-pages.mjs.
 //
 // A line that no source covers is left out, and the site shows "No live feed".
 // If a source fails, its lines are left out too: never report "normal" by default.
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { classify, summarise, norm, LEVELS } from './lib/status.mjs';
+import { readPages } from './operator-pages.mjs';
 
 const at = p => new URL('../' + p, import.meta.url);
 const OP = {
@@ -52,6 +54,7 @@ async function main() {
   const feeds = [{ name: 'Toei Transportation (ODPT open data, CC BY 4.0)', base: 'https://api-public.odpt.org/api/v4/', q: '' }];
   if (key) feeds.push({ name: 'Public Transportation Open Data Center (ODPT)', base: 'https://api.odpt.org/api/v4/', q: '?acl:consumerKey=' + encodeURIComponent(key) });
   else out.sources.push({ name: 'Public Transportation Open Data Center (ODPT)', ok: false, error: 'not set up yet (needs a free access key)' });
+  const pages = readPages();
   await Promise.all(feeds.map(async f => {
     try {
       const [info, rail] = await Promise.all(['odpt:TrainInformation', 'odpt:Railway'].map(t => getJson(f.base + t + f.q)));
@@ -60,6 +63,9 @@ async function main() {
     } catch (e) { out.sources.push({ name: f.name, ok: false, error: 'could not be read at the last check' }); console.error(f.name, '-', String(e.cause?.code || e.message).replace(key || '\0', '***')); }
   }));
   for (const f of feeds) if (f.r) { out.lines = { ...f.r.lines, ...out.lines }; out.other.push(...f.r.other); }
+  const pg = await pages; out.lines = { ...pg.lines, ...out.lines }; // an open feed wins over a web page
+  out.sources.push({ name: `Status pages of ${pg.read} operators`, ok: pg.read > 0, count: Object.keys(pg.lines).length, at: out.generatedAt });
+  for (const name of pg.failed.sort()) out.sources.push({ name: `${name} status page`, ok: false, error: 'could not be read at the last check' });
   fs.writeFileSync(at('site/data/status.json'), JSON.stringify(out));
   const c = {}; for (const s of Object.values(out.lines)) c[s.s] = (c[s.s] || 0) + 1;
   console.log('status:', Object.keys(out.lines).length, 'of', net.lines.length, 'lines', c, 'unmatched', out.other.length);

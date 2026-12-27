@@ -33,6 +33,7 @@ There is no free, open, nationwide status feed for Japanese railways. The site n
 | Source | Covers | Needs |
 |---|---|---|
 | ODPT public endpoint | Toei subway and Nippori-Toneri Liner; Tokyo Sakura Tram | nothing |
+| 27 operators' own status pages, read by `scripts/operator-pages.mjs` | about 60 lines, including JR Shikoku, Nankai and the Nagoya, Sapporo and Sendai subways | nothing |
 | ODPT main endpoint | the operators that publish `TrainInformation` there, mostly Greater Tokyo | `ODPT_KEY` |
 | `data-src/corrections.json` | sections closed long term, each with a source link | manual upkeep |
 
