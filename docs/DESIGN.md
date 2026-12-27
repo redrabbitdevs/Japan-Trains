@@ -17,7 +17,12 @@ One map that is always on screen, and one panel beside it that answers the quest
 └──────────────────────────────┴─────────────────────────────────────────────────────────────┘
 ```
 
-The look comes from the Japanese station sign: a white plate, an indigo band and one red square. The sea takes the indigo and the land takes the white, so the only strong colours on the map are disruptions.
+The site follows each visitor's device setting:
+
+- **Light: Woodblock.** Soft teal sea, paper-coloured land, Prussian blue band and one vermilion square, after Hiroshige's travel prints. Headings use Zen Old Mincho.
+- **Dark: Night platform.** Near-black with green lines when a feed says "Normal", after a station departure board. Headings use Zen Kaku Gothic New.
+
+Both keep the band and square of a Japanese station sign under the site name. The palettes are interpretations, not exact historical colours. All tokens are at the top of `site/css/app.css`; `test/theme.test.mjs` checks their contrast.
 
 ## Status levels
 
