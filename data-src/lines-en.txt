@@ -1,0 +1,354 @@
+# Operator (Japanese as in MLIT N02) | English name | status or home page (blank = not verified)
+#   line (Japanese) = English
+IRいしかわ鉄道|IR Ishikawa Railway|
+IRいしかわ鉄道線=IR Ishikawa Railway Line
+JR東海交通事業|JR Central Transport Service (TKJ)|
+城北線=Johoku Line
+WILLER　TRAINS|Kyoto Tango Railway|
+宮津線=Miyazu Line (Miyamai and Miyatoyo Lines);宮福線=Miyafuku Line
+あいの風とやま鉄道|Ainokaze Toyama Railway|
+あいの風とやま鉄道線=Ainokaze Toyama Railway Line
+いすみ鉄道|Isumi Railway|
+いすみ線=Isumi Line
+えちごトキめき鉄道|Echigo Tokimeki Railway|
+妙高はねうまライン=Myoko Haneuma Line;日本海ひすいライン=Nihonkai Hisui Line
+えちぜん鉄道|Echizen Railway|
+三国芦原線=Mikuni Awara Line;勝山永平寺線=Katsuyama Eiheiji Line
+くま川鉄道|Kumagawa Railway|
+湯前線=Yunomae Line
+こうべ未来都市機構|Kobe Future City Organization|
+摩耶ケーブル線=Maya Cablecar
+しなの鉄道|Shinano Railway|
+しなの鉄道線=Shinano Railway Line;北しなの線=Kita-Shinano Line
+とさでん交通|Tosaden Kotsu|
+伊野線=Ino Line;後免線=Gomen Line;桟橋線=Sanbashi Line;駅前線=Ekimae Line
+のと鉄道|Noto Railway|
+七尾線=Nanao Line (Noto Railway)
+ひたちなか海浜鉄道|Hitachinaka Seaside Railway|
+湊線=Minato Line
+ゆりかもめ|Yurikamome|
+東京臨海新交通臨海線=Yurikamome
+わたらせ渓谷鐵道|Watarase Keikoku Railway|
+わたらせ渓谷線=Watarase Keikoku Line
+アイジーアールいわて銀河鉄道|IGR Iwate Galaxy Railway|
+いわて銀河鉄道線=Iwate Galaxy Railway Line
+アルピコ交通|Alpico Kotsu|
+上高地線=Kamikochi Line
+ハピラインふくい|Hapi-Line Fukui|https://www.hapi-line.co.jp/
+ハピラインふくい線=Hapi-Line Fukui Line
+ラクテンチ|Rakutenchi|
+別府ラクテンチケーブル線=Beppu Rakutenchi Cable Line
+一畑電車|Ichibata Electric Railway|
+北松江線=Kita-Matsue Line;大社線=Taisha Line
+一般社団法人札幌市交通事業振興公社|Sapporo Streetcar|
+1条線=Ichijo Line;山鼻線=Yamahana Line;山鼻西線=Yamahana-Nishi Line;都心線=Toshin Line
+一般財団法人青函トンネル記念館|Seikan Tunnel Museum|
+青函トンネル竜飛斜坑線=Tappi Shako Line
+万葉線|Manyosen|
+新湊港線=Shinminatoko Line;高岡軌道線=Takaoka Kido Line
+三岐鉄道|Sangi Railway|
+三岐線=Sangi Line;北勢線=Hokusei Line;近鉄連絡線=Kintetsu Connecting Line
+三陸鉄道|Sanriku Railway|
+リアス線=Rias Line
+上信電鉄|Joshin Electric Railway|
+上信線=Joshin Line
+上毛電気鉄道|Jomo Electric Railway|
+上毛線=Jomo Line
+上田電鉄|Ueda Electric Railway|
+別所線=Bessho Line
+丹後海陸交通|Tankai (Tango Kairiku Kotsu)|
+天橋立鋼索鉄道=Amanohashidate Cable Car
+九州旅客鉄道|JR Kyushu|https://www.jrkyushu.co.jp/trains/info/
+三角線=Misumi Line;久大線=Kyudai Line;九州新幹線=Kyushu Shinkansen;佐世保線=Sasebo Line;吉都線=Kitto Line;唐津線=Karatsu Line;大村線=Omura Line;宮崎空港線=Miyazaki Kuko Line;山陽線=Sanyo Line (Kanmon Tunnel);後藤寺線=Gotoji Line;指宿枕崎線=Ibusuki Makurazaki Line;日南線=Nichinan Line;日田彦山線=Hitahikosan Line;日豊線=Nippo Line;筑肥線=Chikuhi Line;筑豊線=Chikuho Line;篠栗線=Sasaguri Line;肥薩線=Hisatsu Line;西九州新幹線=Nishi Kyushu Shinkansen;豊肥線=Hohi Line;長崎線=Nagasaki Line;香椎線=Kashii Line;鹿児島線=Kagoshima Line
+井原鉄道|Ibara Railway|
+井原線=Ibara Line
+京成電鉄|Keisei Electric Railway|https://www.keisei.co.jp/
+千原線=Keisei Chihara Line;千葉線=Keisei Chiba Line;成田空港線=Narita Sky Access Line;押上線=Keisei Oshiage Line;本線=Keisei Main Line;東成田線=Keisei Higashi-Narita Line;松戸線=Keisei Matsudo Line;金町線=Keisei Kanamachi Line
+京浜急行電鉄|Keikyu|https://www.keikyu.co.jp/
+久里浜線=Keikyu Kurihama Line;大師線=Keikyu Daishi Line;本線=Keikyu Main Line;空港線=Keikyu Airport Line;逗子線=Keikyu Zushi Line
+京王電鉄|Keio|https://www.keio.co.jp/
+井の頭線=Keio Inokashira Line;京王線=Keio Line;動物園線=Keio Dobutsuen Line;相模原線=Keio Sagamihara Line;競馬場線=Keio Keibajo Line;高尾線=Keio Takao Line
+京福電気鉄道|Keifuku Electric Railroad (Randen)|
+北野線=Randen Kitano Line;嵐山本線=Randen Arashiyama Main Line;鋼索線=Eizan Cable
+京都市|Kyoto Municipal Subway|
+東西線=Kyoto Subway Tozai Line;烏丸線=Kyoto Subway Karasuma Line
+京阪電気鉄道|Keihan Electric Railway|https://www.keihan.co.jp/
+中之島線=Keihan Nakanoshima Line;交野線=Keihan Katano Line;京津線=Keihan Keishin Line;京阪本線=Keihan Main Line;宇治線=Keihan Uji Line;石山坂本線=Keihan Ishiyama Sakamoto Line;鋼索線=Iwashimizu Hachimangu Cable;鴨東線=Keihan Oto Line
+仙台市|Sendai Subway|
+南北線=Sendai Subway Namboku Line;東西線=Sendai Subway Tozai Line
+仙台空港鉄道|Sendai Airport Transit|
+仙台空港線=Sendai Airport Line
+伊予鉄道|Iyotetsu|
+城北線=Johoku Line (Iyotetsu);城南線=Jonan Line;大手町線=Otemachi Line;本町線=Honmachi Line;横河原線=Yokogawara Line;花園線=Hanazono Line;連絡線=Jonan Connecting Line;郡中線=Gunchu Line;高浜線=Takahama Line
+伊勢鉄道|Ise Railway|
+伊勢線=Ise Line
+伊豆急行|Izukyu Corporation|
+伊豆急行線=Izukyu Line
+伊豆箱根鉄道|Izuhakone Railway|
+大雄山線=Daiyuzan Line;駿豆線=Sunzu Line
+伊賀鉄道|Iga Railway|
+伊賀線=Iga Line
+会津鉄道|Aizu Railway|
+会津線=Aizu Line
+信楽高原鐵道|Shigaraki Kohgen Railway|
+信楽線=Shigaraki Line
+函館市|Hakodate City Tram|
+大森線=Omori Line;宝来・谷地頭線=Horai-Yachigashira Line;本線=Hakodate Tram Main Line;湯の川線=Yunokawa Line
+北九州高速鉄道|Kitakyushu Monorail|
+小倉線=Kitakyushu Monorail Kokura Line
+北大阪急行電鉄|Kita-Osaka Kyuko Railway|
+南北線=Kita-Osaka Kyuko Namboku Line
+北条鉄道|Hojo Railway|
+北条線=Hojo Line
+北海道旅客鉄道|JR Hokkaido|https://www3.jrhokkaido.co.jp/webunkou/
+函館線=Hakodate Line;北海道新幹線=Hokkaido Shinkansen;千歳線=Chitose Line;宗谷線=Soya Line;室蘭線=Muroran Line;富良野線=Furano Line;日高線=Hidaka Line;札沼線=Sassho Line (Gakuen Toshi Line);根室線=Nemuro Line;海峡線=Kaikyo Line;石勝線=Sekisho Line;石北線=Sekihoku Line;釧網線=Senmo Line
+北総鉄道|Hokuso Railway|
+北総線=Hokuso Line
+北越急行|Hokuetsu Express|
+ほくほく線=Hokuhoku Line
+北陸鉄道|Hokuriku Railroad|
+浅野川線=Asanogawa Line;石川線=Ishikawa Line
+十国峠|Jukkoku Pass|
+十国鋼索線=Jukkoku Cable Car
+千葉都市モノレール|Chiba Urban Monorail|
+1号線=Chiba Urban Monorail Line 1;2号線=Chiba Urban Monorail Line 2
+南海電気鉄道|Nankai Electric Railway|https://www.nankai.co.jp/
+加太線=Nankai Kada Line;南海本線=Nankai Main Line;和歌山港線=Nankai Wakayamako Line;多奈川線=Nankai Tanagawa Line;泉北線=Nankai Semboku Line;空港線=Nankai Airport Line;鋼索線=Koyasan Cable;高師浜線=Nankai Takashinohama Line;高野線=Nankai Koya Line
+南阿蘇鉄道|Minamiaso Railway|
+高森線=Takamori Line
+叡山電鉄|Eizan Electric Railway|
+叡山本線=Eizan Main Line;鞍馬線=Kurama Line
+名古屋ガイドウェイバス|Nagoya Guideway Bus|
+ガイドウェイバス志段味線=Guideway Bus Shidami Line (Yutorito Line)
+名古屋市|Nagoya Municipal Subway|
+1号線東山線=Nagoya Subway Higashiyama Line;名城線=Nagoya Subway Meijo Line;2号線名港線=Nagoya Subway Meiko Line;3号線鶴舞線=Nagoya Subway Tsurumai Line;6号線桜通線=Nagoya Subway Sakura-dori Line;上飯田線=Nagoya Subway Kamiiida Line
+名古屋臨海高速鉄道|Nagoya Rinkai Rapid Transit|
+西名古屋港線=Aonami Line
+名古屋鉄道|Meitetsu|https://www.meitetsu.co.jp/
+三河線=Meitetsu Mikawa Line;各務原線=Meitetsu Kakamigahara Line;名古屋本線=Meitetsu Nagoya Main Line;小牧線=Meitetsu Komaki Line;尾西線=Meitetsu Bisai Line;常滑線=Meitetsu Tokoname Line;広見線=Meitetsu Hiromi Line;河和線=Meitetsu Kowa Line;津島線=Meitetsu Tsushima Line;瀬戸線=Meitetsu Seto Line;犬山線=Meitetsu Inuyama Line;知多新線=Meitetsu Chita New Line;空港線=Meitetsu Airport Line;竹鼻線=Meitetsu Takehana Line;築港線=Meitetsu Chikko Line;羽島線=Meitetsu Hashima Line;蒲郡線=Meitetsu Gamagori Line;西尾線=Meitetsu Nishio Line;豊川線=Meitetsu Toyokawa Line;豊田線=Meitetsu Toyota Line
+和歌山電鐵|Wakayama Electric Railway|
+貴志川線=Kishigawa Line
+四国ケーブル|Shikoku Cable|
+八栗ケーブル=Yakuri Cable
+四国旅客鉄道|JR Shikoku|https://www.jr-shikoku.co.jp/info/
+予土線=Yodo Line;予讃線=Yosan Line;内子線=Uchiko Line;土讃線=Dosan Line;徳島線=Tokushima Line;本四備讃線=Honshi-Bisan Line (Shikoku side);牟岐線=Mugi Line;高徳線=Kotoku Line;鳴門線=Naruto Line
+四日市あすなろう鉄道|Yokkaichi Asunarou Railway|
+八王子線=Hachioji Line;内部線=Utsube Line
+土佐くろしお鉄道|Tosa Kuroshio Railway|
+中村線=Nakamura Line;宿毛線=Sukumo Line;阿佐線=Asa Line (Gomen-Nahari Line)
+埼玉新都市交通|Saitama New Urban Transit|
+伊奈線=New Shuttle (Ina Line)
+埼玉高速鉄道|Saitama Railway|
+埼玉高速鉄道線=Saitama Railway Line (Saitama Stadium Line)
+多摩都市モノレール|Tama Monorail|
+多摩都市モノレール線=Tama Toshi Monorail Line
+大井川鐵道|Oigawa Railway|
+井川線=Ikawa Line;大井川本線=Oigawa Main Line
+大山観光電鉄|Oyama Kanko Railway|
+大山鋼索線=Oyama Cable Car
+大阪モノレール|Osaka Monorail|
+国際文化公園都市モノレール線(彩都線)=Osaka Monorail Saito Line;大阪モノレール線=Osaka Monorail Main Line
+大阪市高速電気軌道|Osaka Metro|https://www.osakametro.co.jp/
+1号線(御堂筋線)=Osaka Metro Midosuji Line;2号線(谷町線)=Osaka Metro Tanimachi Line;3号線(四つ橋線)=Osaka Metro Yotsubashi Line;4号線(中央線)=Osaka Metro Chuo Line;5号線(千日前線)=Osaka Metro Sennichimae Line;6号線(堺筋線)=Osaka Metro Sakaisuji Line;7号線(長堀鶴見緑地線)=Osaka Metro Nagahori Tsurumi-ryokuchi Line;8号線(今里筋線)=Osaka Metro Imazatosuji Line;南港ポートタウン線=Osaka Metro Nanko Port Town Line (New Tram)
+天竜浜名湖鉄道|Tenryu Hamanako Railroad|
+天竜浜名湖線=Tenryu Hamanako Line
+宇都宮ライトレール|Utsunomiya Light Rail|
+宇都宮芳賀ライトレール線=Utsunomiya Haga Light Rail Line
+富士山麓電気鉄道|Fujikyu Railway|
+大月線=Fujikyuko Otsuki Line;河口湖線=Fujikyuko Kawaguchiko Line
+富山地方鉄道|Toyama Chiho Railway|
+上滝線=Kamidaki Line;不二越線=Fujikoshi Line;呉羽線=Toyama Tram Kureha Line;安野屋線=Toyama Tram Yasunoya Line;富山港線=Toyamako Line;富山都心線=Toyama Tram Toshin Line;富山駅南北接続線=Toyama Station North-South Link;支線=Toyama Tram Branch Line;本線=Toyama Chiho Railway Main Line;立山線=Tateyama Line
+小湊鐵道|Kominato Railway|
+小湊鐵道線=Kominato Line
+小田急箱根|Odakyu Hakone|
+鉄道線=Hakone Tozan Line;鋼索線=Hakone Tozan Cable Car
+小田急電鉄|Odakyu Electric Railway|https://www.odakyu.jp/
+多摩線=Odakyu Tama Line;小田原線=Odakyu Odawara Line;江ノ島線=Odakyu Enoshima Line
+山万|Yamaman|
+ユーカリが丘線=Yukarigaoka Line
+山形鉄道|Yamagata Railway|
+フラワー長井線=Flower Nagai Line
+山陽電気鉄道|Sanyo Electric Railway|
+本線=Sanyo Electric Railway Main Line;網干線=Sanyo Aboshi Line
+岡山電気軌道|Okayama Electric Tramway|
+東山本線=Higashiyama Main Line;清輝橋線=Seikibashi Line
+岳南電車|Gakunan Electric Train|
+岳南鉄道線=Gakunan Railway Line
+島原鉄道|Shimabara Railway|
+島原鉄道線=Shimabara Railway Line
+嵯峨野観光鉄道|Sagano Scenic Railway|
+嵯峨野観光線=Sagano Scenic Line
+平成筑豊鉄道|Heisei Chikuho Railway|
+伊田線=Ita Line;田川線=Tagawa Line;糸田線=Itoda Line;門司港レトロ観光線=Mojiko Retro Scenic Line
+広島電鉄|Hiroshima Electric Railway (Hiroden)|
+宇品線=Hiroden Ujina Line;宮島線=Hiroden Miyajima Line;本線=Hiroden Main Line;横川線=Hiroden Yokogawa Line;江波線=Hiroden Eba Line;白島線=Hiroden Hakushima Line;皆実線=Hiroden Minami Line
+広島高速交通|Hiroshima Rapid Transit (Astram)|
+広島新交通1号線=Astram Line
+弘南鉄道|Konan Railway|
+大鰐線=Owani Line;弘南線=Konan Line
+御岳登山鉄道|Mitake Tozan Railway|
+ケーブルカー=Mitake Tozan Cable Car
+愛知環状鉄道|Aichi Loop Railway|
+愛知環状鉄道線=Aichi Loop Line
+愛知高速交通|Aichi Rapid Transit|
+東部丘陵線=Linimo (Tobu Kyuryo Line)
+明知鉄道|Akechi Railway|
+明知線=Akechi Line
+智頭急行|Chizu Express|
+智頭線=Chizu Line
+札幌市|Sapporo Municipal Subway|
+南北線=Sapporo Subway Namboku Line;東西線=Sapporo Subway Tozai Line;東豊線=Sapporo Subway Toho Line
+東京モノレール|Tokyo Monorail|
+東京モノレール羽田空港線=Tokyo Monorail Haneda Airport Line
+東京地下鉄|Tokyo Metro|https://www.tokyometro.jp/unkou/
+11号線半蔵門線=Tokyo Metro Hanzomon Line;13号線副都心線=Tokyo Metro Fukutoshin Line;2号線日比谷線=Tokyo Metro Hibiya Line;3号線銀座線=Tokyo Metro Ginza Line;4号線丸ノ内線=Tokyo Metro Marunouchi Line;5号線東西線=Tokyo Metro Tozai Line;7号線南北線=Tokyo Metro Namboku Line;8号線有楽町線=Tokyo Metro Yurakucho Line;9号線千代田線=Tokyo Metro Chiyoda Line
+東京臨海高速鉄道|Tokyo Waterfront Area Rapid Transit|
+臨海副都心線=Rinkai Line
+東京都|Toei Transportation|https://www.kotsu.metro.tokyo.jp/
+10号線新宿線=Toei Shinjuku Line;12号線大江戸線=Toei Oedo Line;1号線浅草線=Toei Asakusa Line;6号線三田線=Toei Mita Line;日暮里・舎人ライナー=Nippori-Toneri Liner;荒川線=Tokyo Sakura Tram (Toden Arakawa Line)
+東急電鉄|Tokyu Railways|https://www.tokyu.co.jp/railway/
+こどもの国線=Kodomonokuni Line;世田谷線=Tokyu Setagaya Line;大井町線=Tokyu Oimachi Line;東急多摩川線=Tokyu Tamagawa Line;東急新横浜線=Tokyu Shin-Yokohama Line;東横線=Tokyu Toyoko Line;池上線=Tokyu Ikegami Line;田園都市線=Tokyu Den-en-toshi Line;目黒線=Tokyu Meguro Line
+東日本旅客鉄道|JR East|https://traininfo.jreast.co.jp/train_info/e/
+上越新幹線=Joetsu Shinkansen;上越線=Joetsu Line;両毛線=Ryomo Line;中央線=Chuo Line (JR East);久留里線=Kururi Line;五日市線=Itsukaichi Line;五能線=Gono Line;京葉線=Keiyo Line;仙山線=Senzan Line;仙石線=Senseki Line;伊東線=Ito Line;信越線=Shin'etsu Line;八戸線=Hachinohe Line;八高線=Hachiko Line;内房線=Uchibo Line;北上線=Kitakami Line;北陸新幹線=Hokuriku Shinkansen (Takasaki–Joetsumyoko);南武線=Nambu Line;只見線=Tadami Line;吾妻線=Agatsuma Line;外房線=Sotobo Line;大湊線=Ominato Line;大糸線=Oito Line (JR East);大船渡線=Ofunato Line;奥羽線=Ou Line;小海線=Koumi Line;山田線=Yamada Line;川越線=Kawagoe Line;左沢線=Aterazawa Line;常磐線=Joban Line;弥彦線=Yahiko Line;成田線=Narita Line;日光線=Nikko Line;東北新幹線=Tohoku Shinkansen;東北線=Tohoku Line;東海道線=Tokaido Line (JR East);東金線=Togane Line;根岸線=Negishi Line;横浜線=Yokohama Line;横須賀線=Yokosuka Line;武蔵野線=Musashino Line;気仙沼線=Kesennuma Line;水戸線=Mito Line;水郡線=Suigun Line;津軽線=Tsugaru Line;烏山線=Karasuyama Line;田沢湖線=Tazawako Line;男鹿線=Oga Line;白新線=Hakushin Line;相模線=Sagami Line;石巻線=Ishinomaki Line;磐越東線=Ban'etsu East Line;磐越西線=Ban'etsu West Line;篠ノ井線=Shinonoi Line;米坂線=Yonesaka Line;総武線=Sobu Line;羽越線=Uetsu Line;花輪線=Hanawa Line;赤羽線=Akabane Line;越後線=Echigo Line;釜石線=Kamaishi Line;陸羽東線=Rikuu East Line;陸羽西線=Rikuu West Line;青梅線=Ome Line;飯山線=Iiyama Line;高崎線=Takasaki Line;鶴見線=Tsurumi Line;鹿島線=Kashima Line
+東武鉄道|Tobu Railway|https://www.tobu.co.jp/
+亀戸線=Tobu Kameido Line;伊勢崎線=Tobu Isesaki Line (Skytree Line);佐野線=Tobu Sano Line;大師線=Tobu Daishi Line;宇都宮線=Tobu Utsunomiya Line;小泉線=Tobu Koizumi Line;日光線=Tobu Nikko Line;東上本線=Tobu Tojo Line;桐生線=Tobu Kiryu Line;越生線=Tobu Ogose Line;野田線=Tobu Noda Line (Urban Park Line);鬼怒川線=Tobu Kinugawa Line
+東海旅客鉄道|JR Central|https://traininfo.jr-central.co.jp/
+中央線=Chuo Line (JR Central);参宮線=Sangu Line;名松線=Meisho Line;太多線=Taita Line;御殿場線=Gotemba Line;東海道新幹線=Tokaido Shinkansen;東海道線=Tokaido Line (JR Central);武豊線=Taketoyo Line;紀勢線=Kisei Line (JR Central);身延線=Minobu Line;関西線=Kansai Line (JR Central);飯田線=Iida Line;高山線=Takayama Line (JR Central)
+東葉高速鉄道|Toyo Rapid Railway|
+東葉高速線=Toyo Rapid Line
+松浦鉄道|Matsuura Railway|
+西九州線=Nishi-Kyushu Line
+横浜シーサイドライン|Yokohama Seaside Line|
+金沢シーサイドライン=Kanazawa Seaside Line
+横浜市|Yokohama Municipal Subway|
+ブルーライン=Yokohama Subway Blue Line;4号線=Yokohama Subway Green Line
+横浜高速鉄道|Yokohama Minatomirai Railway|
+みなとみらい21線=Minatomirai Line
+樽見鉄道|Tarumi Railway|
+樽見線=Tarumi Line
+比叡山鉄道|Hieizan Railway|
+比叡山鉄道線=Sakamoto Cable
+水島臨海鉄道|Mizushima Rinkai Railway|
+水島本線=Mizushima Main Line
+水間鉄道|Mizuma Railway|
+水間線=Mizuma Line
+江ノ島電鉄|Enoshima Electric Railway (Enoden)|
+江ノ島電鉄線=Enoshima Electric Railway Line
+沖縄都市モノレール|Okinawa Urban Monorail (Yui Rail)|
+沖縄都市モノレール線=Yui Rail
+津軽鉄道|Tsugaru Railway|
+津軽鉄道線=Tsugaru Railway Line
+流鉄|Ryutetsu|
+流山線=Nagareyama Line
+湘南モノレール|Shonan Monorail|
+江の島線=Shonan Monorail Enoshima Line
+熊本市|Kumamoto City Tram|
+上熊本線=Kami-Kumamoto Line;健軍線=Kengun Line;幹線=Kumamoto Tram Main Line;水前寺線=Suizenji Line;田崎線=Tasaki Line
+熊本電気鉄道|Kumamoto Electric Railway|
+菊池線=Kikuchi Line;藤崎線=Fujisaki Line
+甘木鉄道|Amagi Railway|
+甘木線=Amagi Railway Amagi Line
+由利高原鉄道|Yuri Kogen Railway|
+鳥海山ろく線=Chokai Sanroku Line
+皿倉登山鉄道|Sarakura Tozan Railway|
+帆柱ケーブル線=Hobashira Cable (Sarakurayama Cable Car)
+相模鉄道|Sotetsu (Sagami Railway)|https://www.sotetsu.co.jp/
+相鉄いずみ野線=Sotetsu Izumino Line;相鉄新横浜線=Sotetsu Shin-Yokohama Line;相鉄本線=Sotetsu Main Line
+真岡鐵道|Mooka Railway|
+真岡線=Mooka Line
+神戸六甲鉄道|Kobe Rokko Railway|
+六甲ケーブル線=Rokko Cable
+神戸市|Kobe Municipal Subway|
+西神・山手線=Kobe Subway Seishin-Yamate Line;北神線=Kobe Subway Hokushin Line;海岸線=Kobe Subway Kaigan Line
+神戸新交通|Kobe New Transit|
+ポートアイランド線=Port Liner;六甲アイランド線=Rokko Liner
+神戸電鉄|Kobe Electric Railway (Shintetsu)|
+三田線=Shintetsu Sanda Line;公園都市線=Shintetsu Koen-Toshi Line;有馬線=Shintetsu Arima Line;神戸高速線=Shintetsu Kobe Kosoku Line;粟生線=Shintetsu Ao Line
+福井鉄道|Fukui Railway|
+福武線=Fukubu Line
+福岡市|Fukuoka City Subway|
+1号線(空港線)=Fukuoka Subway Airport Line;2号線(箱崎線)=Fukuoka Subway Hakozaki Line;3号線(七隈線)=Fukuoka Subway Nanakuma Line
+福島交通|Fukushima Transportation|
+飯坂線=Iizaka Line
+秋田内陸縦貫鉄道|Akita Nairiku Railway|
+秋田内陸線=Akita Nairiku Line
+秩父鉄道|Chichibu Railway|
+秩父本線=Chichibu Main Line
+立山黒部貫光|Tateyama Kurobe Kanko|
+鋼索線=Tateyama Cable Car and Kurobe Cable Car
+筑波観光鉄道|Tsukuba Kanko Railway|
+筑波山鋼索鉄道線=Mt. Tsukuba Cable Car
+筑豊電気鉄道|Chikuho Electric Railroad|
+筑豊電気鉄道線=Chikuho Electric Railroad Line
+紀州鉄道|Kishu Railway|
+紀州鉄道線=Kishu Railway Line
+肥薩おれんじ鉄道|Hisatsu Orange Railway|
+肥薩おれんじ鉄道線=Hisatsu Orange Railway Line
+能勢電鉄|Nose Electric Railway|
+妙見線=Myoken Line;日生線=Nissei Line
+舞浜リゾートライン|Maihama Resort Line|
+ディズニーリゾートライン=Disney Resort Line
+芝山鉄道|Shibayama Railway|
+芝山鉄道線=Shibayama Railway Line
+若桜鉄道|Wakasa Railway|
+若桜線=Wakasa Line
+西日本旅客鉄道|JR West|https://trafficinfo.westjr.co.jp/
+JR東西線=JR Tozai Line;おおさか東線=Osaka Higashi Line;七尾線=Nanao Line (JR West);伯備線=Hakubi Line;加古川線=Kakogawa Line;北陸新幹線=Hokuriku Shinkansen (Joetsumyoko–Tsuruga);北陸線=Hokuriku Line;博多南線=Hakata-Minami Line;可部線=Kabe Line;吉備線=Kibi Line (Momotaro Line);呉線=Kure Line;和歌山線=Wakayama Line;因美線=Imbi Line;城端線=Johana Line;境線=Sakai Line;大糸線=Oito Line (JR West);大阪環状線=Osaka Loop Line;奈良線=Nara Line (JR West);姫新線=Kishin Line;宇部線=Ube Line;宇野線=Uno Line;小浜線=Obama Line;小野田線=Onoda Line;山口線=Yamaguchi Line;山陰線=San'in Line;山陽新幹線=San'yo Shinkansen;山陽線=San'yo Line;岩徳線=Gantoku Line;播但線=Bantan Line;木次線=Kisuki Line;本四備讃線=Honshi-Bisan Line (Honshu side);東海道線=Tokaido Line (JR West);桜井線=Sakurai Line (Man-yo Mahoroba Line);桜島線=Sakurajima Line (JR Yumesaki Line);氷見線=Himi Line;津山線=Tsuyama Line;湖西線=Kosei Line;片町線=Katamachi Line (Gakkentoshi Line);福塩線=Fukuen Line;福知山線=Fukuchiyama Line;紀勢線=Kisei Line (JR West);美祢線=Mine Line;舞鶴線=Maizuru Line;芸備線=Geibi Line;草津線=Kusatsu Line;赤穂線=Ako Line;越美北線=Etsumi-Hoku Line (Kuzuryu Line);関西空港線=Kansai Airport Line;関西線=Kansai Line (JR West);阪和線=Hanwa Line;高山線=Takayama Line (JR West)
+西日本鉄道|Nishitetsu|https://www.nishitetsu.jp/
+天神大牟田線=Nishitetsu Tenjin Omuta Line;太宰府線=Nishitetsu Dazaifu Line;甘木線=Nishitetsu Amagi Line;貝塚線=Nishitetsu Kaizuka Line
+西武鉄道|Seibu Railway|https://www.seiburailway.jp/
+国分寺線=Seibu Kokubunji Line;多摩川線=Seibu Tamagawa Line;多摩湖線=Seibu Tamako Line;山口線=Seibu Yamaguchi Line (Leo Liner);拝島線=Seibu Haijima Line;新宿線=Seibu Shinjuku Line;池袋線=Seibu Ikebukuro Line;狭山線=Seibu Sayama Line;西武園線=Seibu Seibuen Line;西武有楽町線=Seibu Yurakucho Line;西武秩父線=Seibu Chichibu Line;豊島線=Seibu Toshima Line
+豊橋鉄道|Toyohashi Railroad|
+東田本線=Azumada Main Line;渥美線=Atsumi Line
+近江鉄道|Ohmi Railway|
+八日市線=Ohmi Yokaichi Line;多賀線=Ohmi Taga Line;本線=Ohmi Main Line
+近畿日本鉄道|Kintetsu Railway|https://www.kintetsu.co.jp/
+けいはんな線=Kintetsu Keihanna Line;京都線=Kintetsu Kyoto Line;信貴線=Kintetsu Shigi Line;南大阪線=Kintetsu Minami Osaka Line;吉野線=Kintetsu Yoshino Line;名古屋線=Kintetsu Nagoya Line;大阪線=Kintetsu Osaka Line;天理線=Kintetsu Tenri Line;奈良線=Kintetsu Nara Line;山田線=Kintetsu Yamada Line;御所線=Kintetsu Gose Line;志摩線=Kintetsu Shima Line;橿原線=Kintetsu Kashihara Line;湯の山線=Kintetsu Yunoyama Line;生駒線=Kintetsu Ikoma Line;生駒鋼索線=Ikoma Cable;田原本線=Kintetsu Tawaramoto Line;西信貴鋼索線=Nishi-Shigi Cable;道明寺線=Kintetsu Domyoji Line;鈴鹿線=Kintetsu Suzuka Line;長野線=Kintetsu Nagano Line;難波線=Kintetsu Namba Line;鳥羽線=Kintetsu Toba Line
+道南いさりび鉄道|South Hokkaido Railway|
+道南いさりび鉄道線=Isaribi Tetsudo Line
+遠州鉄道|Enshu Railway|
+鉄道線=Enshu Railway Line
+野岩鉄道|Yagan Railway|
+会津鬼怒川線=Aizu Kinugawa Line
+銚子電気鉄道|Choshi Electric Railway|
+銚子電気鉄道線=Choshi Electric Railway Line
+錦川鉄道|Nishikigawa Railway|
+錦川清流線=Nishikigawa Seiryu Line
+長崎電気軌道|Nagasaki Electric Tramway|
+大浦支線=Nagasaki Tram Oura Branch;本線=Nagasaki Tram Main Line;桜町支線=Nagasaki Tram Sakuramachi Branch;蛍茶屋支線=Nagasaki Tram Hotarujaya Branch;赤迫支線=Nagasaki Tram Akasako Branch
+長良川鉄道|Nagaragawa Railway|
+越美南線=Etsumi-Nan Line
+長野電鉄|Nagano Electric Railway|
+長野線=Nagano Line
+関東鉄道|Kanto Railway|
+常総線=Joso Line;竜ヶ崎線=Ryugasaki Line
+阪堺電気軌道|Hankai Tramway|
+上町線=Hankai Uemachi Line;阪堺線=Hankai Line
+阪急電鉄|Hankyu Railway|https://www.hankyu.co.jp/
+京都線=Hankyu Kyoto Line;今津線=Hankyu Imazu Line;伊丹線=Hankyu Itami Line;千里線=Hankyu Senri Line;宝塚線=Hankyu Takarazuka Line;嵐山線=Hankyu Arashiyama Line;甲陽線=Hankyu Koyo Line;神戸線=Hankyu Kobe Line;神戸高速線=Hankyu Kobe Kosoku Line;箕面線=Hankyu Minoh Line
+阪神電気鉄道|Hanshin Electric Railway|https://www.hanshin.co.jp/
+本線=Hanshin Main Line;武庫川線=Hanshin Mukogawa Line;神戸高速線=Hanshin Kobe Kosoku Line;阪神なんば線=Hanshin Namba Line
+阿佐海岸鉄道|Asa Kaigan Railway|
+阿佐東線=Asato Line (dual-mode vehicle)
+阿武隈急行|Abukuma Express|
+阿武隈急行線=Abukuma Express Line
+青い森鉄道|Aoimori Railway|
+青い森鉄道線=Aoimori Railway Line
+静岡鉄道|Shizuoka Railway|
+静岡清水線=Shizuoka-Shimizu Line
+鞍馬寺|Kurama-dera Temple|
+鞍馬山鋼索鉄道=Kurama-dera Cable
+養老鉄道|Yoro Railway|
+養老線=Yoro Line
+首都圏新都市鉄道|Metropolitan Intercity Railway (Tsukuba Express)|
+常磐新線=Tsukuba Express
+高尾登山電鉄|Takao Tozan Railway|
+高尾鋼索線=Takao Tozan Cable Car
+高松琴平電気鉄道|Kotoden|
+志度線=Kotoden Shido Line;琴平線=Kotoden Kotohira Line;長尾線=Kotoden Nagao Line
+鹿児島市|Kagoshima City Tram|
+唐湊線=Toso Line;第一期線=Daiikki Line;第二期線=Dainiki Line;谷山線=Taniyama Line
+鹿島臨海鉄道|Kashima Rinkai Railway|
+大洗鹿島線=Oarai-Kashima Line
+黒部峡谷鉄道|Kurobe Gorge Railway|
+本線=Kurobe Gorge Railway

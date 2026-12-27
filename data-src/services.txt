@@ -1,0 +1,24 @@
+# Services passengers know by name that run over one or more registered lines.
+# id | operator | type | English | Japanese | aliases in status feeds | mode | stations
+# mode "all": every station of the operator on the shortest path through the listed points; "stops": only the listed stations.
+yamanote|東日本旅客鉄道|jr|Yamanote Line|山手線||all|東京,上野,田端,池袋,新宿,渋谷,品川,東京
+keihin-tohoku|東日本旅客鉄道|jr|Keihin-Tohoku / Negishi Line|京浜東北線・根岸線|京浜東北線,京浜東北根岸線|all|大宮,浦和,赤羽,王子,田端,上野,東京,品川,川崎,横浜,桜木町,磯子,大船
+saikyo|東日本旅客鉄道|jr|Saikyo Line|埼京線|埼京線・川越線,埼京川越線|stops|大崎,恵比寿,渋谷,新宿,池袋,板橋,十条,赤羽,北赤羽,浮間舟渡,戸田公園,戸田,北戸田,武蔵浦和,中浦和,南与野,与野本町,北与野,大宮
+shonan-shinjuku|東日本旅客鉄道|jr|Shonan-Shinjuku Line|湘南新宿ライン||stops|大宮,浦和,赤羽,池袋,新宿,渋谷,恵比寿,大崎,西大井,武蔵小杉,新川崎,横浜,戸塚,大船
+ueno-tokyo|東日本旅客鉄道|jr|Ueno-Tokyo Line|上野東京ライン||stops|上野,東京,新橋,品川
+utsunomiya|東日本旅客鉄道|jr|Utsunomiya Line|宇都宮線||stops|上野,尾久,赤羽,浦和,さいたま新都心,大宮,土呂,東大宮,蓮田,白岡,新白岡,久喜,東鷲宮,栗橋,古河,野木,間々田,小山,小金井,自治医大,石橋,雀宮,宇都宮
+chuo-rapid|東日本旅客鉄道|jr|Chuo Line (Rapid)|中央線快速|中央線快速電車,中央線(快速)|stops|東京,神田,御茶ノ水,四ツ谷,新宿,中野,高円寺,阿佐ケ谷,荻窪,西荻窪,吉祥寺,三鷹,武蔵境,東小金井,武蔵小金井,国分寺,西国分寺,国立,立川,日野,豊田,八王子,西八王子,高尾
+chuo-sobu|東日本旅客鉄道|jr|Chuo-Sobu Line (Local)|中央・総武線各駅停車|中央総武線各駅停車,中央総武線(各停),中央・総武各駅停車|all|三鷹,中野,新宿,御茶ノ水,秋葉原,錦糸町,船橋,千葉
+sobu-rapid|東日本旅客鉄道|jr|Yokosuka / Sobu Line (Rapid)|横須賀線・総武快速線|総武快速線,横須賀・総武快速線|stops|久里浜,衣笠,横須賀,田浦,東逗子,逗子,鎌倉,北鎌倉,大船,戸塚,東戸塚,保土ケ谷,横浜,新川崎,武蔵小杉,西大井,品川,新橋,東京,新日本橋,馬喰町,錦糸町,新小岩,市川,船橋,津田沼,稲毛,千葉
+joban-rapid|東日本旅客鉄道|jr|Joban Line (Rapid)|常磐線快速|常磐線(快速),常磐線快速電車|stops|上野,日暮里,三河島,南千住,北千住,松戸,柏,我孫子,天王台,取手
+joban-local|東日本旅客鉄道|jr|Joban Line (Local)|常磐線各駅停車|常磐線(各停)|all|綾瀬,松戸,柏,取手
+yamagata|東日本旅客鉄道|shinkansen|Yamagata Shinkansen|山形新幹線||stops|福島,米沢,高畠,赤湯,かみのやま温泉,山形,天童,さくらんぼ東根,村山,大石田,新庄
+akita|東日本旅客鉄道|shinkansen|Akita Shinkansen|秋田新幹線||stops|盛岡,雫石,田沢湖,角館,大曲,秋田
+jr-kyoto|西日本旅客鉄道|jr|JR Kyoto Line|JR京都線|京都線|all|京都,高槻,新大阪,大阪
+jr-kobe|西日本旅客鉄道|jr|JR Kobe Line|JR神戸線|神戸線|all|大阪,尼崎,三ノ宮,神戸,西明石,姫路
+jr-takarazuka|西日本旅客鉄道|jr|JR Takarazuka Line|JR宝塚線|宝塚線|all|大阪,尼崎,伊丹,宝塚,三田,篠山口
+biwako|西日本旅客鉄道|jr|Biwako Line|琵琶湖線||all|京都,草津,米原,長浜
+yamatoji|西日本旅客鉄道|jr|Yamatoji Line|大和路線||all|加茂,奈良,王寺,天王寺,JR難波
+sagano|西日本旅客鉄道|jr|Sagano Line|嵯峨野線||all|京都,嵯峨嵐山,亀岡,園部
+seto-ohashi|西日本旅客鉄道|jr|Seto-Ohashi Line|瀬戸大橋線||all|岡山,茶屋町,児島
+fukuhoku-yutaka|九州旅客鉄道|jr|Fukuhoku Yutaka Line|福北ゆたか線||all|黒崎,折尾,直方,飯塚,桂川,篠栗,吉塚,博多

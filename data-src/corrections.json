@@ -1,0 +1,470 @@
+{
+  "_": "Changes since the MLIT N02 edition (valid to 2025-12-31), each with a source.",
+  "merge": [
+    [
+      "名古屋市",
+      [
+        "2号線名城線",
+        "4号線名城線"
+      ],
+      "名城線"
+    ],
+    [
+      "横浜市",
+      [
+        "1号線",
+        "3号線"
+      ],
+      "ブルーライン"
+    ],
+    [
+      "神戸市",
+      [
+        "西神線",
+        "西神延伸線",
+        "山手線"
+      ],
+      "西神・山手線"
+    ],
+    [
+      "東京地下鉄",
+      [
+        "4号線丸ノ内線",
+        "4号線丸ノ内線分岐線"
+      ],
+      "4号線丸ノ内線"
+    ],
+    [
+      "三陸鉄道",
+      [
+        "リアス線",
+        "北リアス線",
+        "南リアス線"
+      ],
+      "リアス線"
+    ]
+  ],
+  "closedLines": [
+    {
+      "op": "北海道旅客鉄道",
+      "line": "留萌線",
+      "date": "2026-04-01",
+      "src": "https://news.railway-pressnet.com/archives/85216"
+    }
+  ],
+  "replacedByService": [
+    [
+      "東日本旅客鉄道",
+      "山手線"
+    ]
+  ],
+  "closedStations": [
+    {
+      "op": "北海道旅客鉄道",
+      "st": [
+        "仁山",
+        "二股"
+      ],
+      "date": "2026-03-14",
+      "src": "https://news.mynavi.jp/article/20251213-3806623/"
+    },
+    {
+      "op": "筑豊電気鉄道",
+      "st": [
+        "西黒崎"
+      ],
+      "date": "2026-07-31",
+      "src": "https://ja.wikipedia.org/wiki/2026年の鉄道"
+    }
+  ],
+  "renamed": [
+    {
+      "op": "くま川鉄道",
+      "from": "川村",
+      "to": "相良十島",
+      "en": "Sagara-Toshima",
+      "src": "https://news.mynavi.jp/article/20260325-4259118/"
+    },
+    {
+      "op": "くま川鉄道",
+      "from": "東多良木",
+      "to": "多良木青蓮寺",
+      "en": "Taragi-Shorenji",
+      "src": "https://news.mynavi.jp/article/20260325-4259118/"
+    }
+  ],
+  "opened": [
+    {
+      "op": "ハピラインふくい",
+      "line": "ハピラインふくい線",
+      "st": "しきぶ",
+      "en": "Shikibu",
+      "between": [
+        "王子保",
+        "武生"
+      ],
+      "src": "https://railf.jp/news/2025/12/12/180500.html"
+    },
+    {
+      "op": "西日本旅客鉄道",
+      "line": "山陽線",
+      "st": "手柄山平和公園",
+      "en": "Tegarayama-Heiwakoen",
+      "between": [
+        "姫路",
+        "英賀保"
+      ],
+      "src": "https://www.tetsudo.com/event/59332/"
+    }
+  ],
+  "longterm": [
+    {
+      "op": "東日本旅客鉄道",
+      "line": "津軽線",
+      "from": "蟹田",
+      "to": "三厩",
+      "why": "Storm damage from August 2022. The section will not reopen: it is due to be abolished on 1 April 2027.",
+      "src": "https://tetsudokyogikai.net/column/suspended"
+    },
+    {
+      "op": "東日本旅客鉄道",
+      "line": "北上線",
+      "from": "ほっとゆだ",
+      "to": "横手",
+      "why": "Heavy rain on 2 August 2026. JR East expects to reopen around summer 2027. Replacement buses run.",
+      "src": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=kitakamiline"
+    },
+    {
+      "op": "東日本旅客鉄道",
+      "line": "釜石線",
+      "from": "花巻",
+      "to": "遠野",
+      "why": "A slope collapsed on the parallel highway on 7 December 2026. No reopening date. Replacement buses run.",
+      "src": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=kamaishiline"
+    },
+    {
+      "op": "東日本旅客鉄道",
+      "line": "陸羽東線",
+      "from": "鳴子温泉",
+      "to": "新庄",
+      "why": "Heavy rain in July 2024. Repairs are due to finish in fiscal 2028.",
+      "src": "https://tetsudokyogikai.net/column/suspended"
+    },
+    {
+      "op": "東日本旅客鉄道",
+      "line": "米坂線",
+      "from": "今泉",
+      "to": "坂町",
+      "why": "Heavy rain in August 2022. The future of the section is still being discussed with local governments.",
+      "src": "https://tetsudokyogikai.net/column/suspended"
+    },
+    {
+      "op": "東日本旅客鉄道",
+      "line": "久留里線",
+      "from": "久留里",
+      "to": "上総亀山",
+      "why": "Typhoon damage in September 2026. JR East will not repair the section, which is due to be abolished at the end of March 2027.",
+      "src": "https://tetsudokyogikai.net/column/suspended"
+    },
+    {
+      "op": "小湊鐵道",
+      "line": "小湊鐵道線",
+      "from": "高滝",
+      "to": "上総中野",
+      "why": "Rain and typhoon damage in 2026. Full reopening is expected to take six months to a year or more.",
+      "src": "https://tetsudokyogikai.net/column/suspended"
+    },
+    {
+      "op": "いすみ鉄道",
+      "line": "いすみ線",
+      "from": "大原",
+      "to": "上総中野",
+      "why": "Closed since a derailment in October 2024. The Ohara to Otaki section is aiming for autumn 2027.",
+      "src": "https://tetsudokyogikai.net/column/suspended"
+    },
+    {
+      "op": "大井川鐵道",
+      "line": "大井川本線",
+      "from": "川根温泉笹間渡",
+      "to": "千頭",
+      "why": "Typhoon damage in September 2022. Reopening is expected in spring 2029.",
+      "src": "https://tetsudokyogikai.net/column/suspended"
+    },
+    {
+      "op": "西日本旅客鉄道",
+      "line": "美祢線",
+      "from": "厚狭",
+      "to": "長門市",
+      "why": "Heavy rain in July 2023. The railway will not return: a bus rapid transit service is planned instead.",
+      "src": "https://tetsudokyogikai.net/column/suspended"
+    },
+    {
+      "op": "九州旅客鉄道",
+      "line": "肥薩線",
+      "from": "八代",
+      "to": "吉松",
+      "why": "Heavy rain in July 2020. Yatsushiro to Hitoyoshi is targeted for around fiscal 2033. Hitoyoshi to Yoshimatsu has no date.",
+      "src": "https://www.jrkyushu.co.jp/news/__icsFiles/afieldfile/2026/07/21/20260721Hisatu_Line_restoration_.pdf"
+    },
+    {
+      "op": "九州旅客鉄道",
+      "line": "日田彦山線",
+      "from": "添田",
+      "to": "夜明",
+      "why": "Heavy rain in July 2017. Rail service has been replaced by the BRT Hikoboshi Line bus since August 2023.",
+      "src": "https://en.wikipedia.org/wiki/Hitahikosan_Line"
+    },
+    {
+      "op": "阿佐海岸鉄道",
+      "line": "阿佐東線",
+      "from": "阿波海南",
+      "to": "甲浦",
+      "why": "All services have been cancelled since 16 October 2026 because of faults in all three dual-mode vehicles. No reopening date.",
+      "src": "https://tetsudokyogikai.net/column/suspended"
+    }
+  ],
+  "cut": {
+    "_": "Junction shortcuts in the track data that are not a stop-to-stop passenger hop.",
+    "list": [
+      [
+        "九州旅客鉄道",
+        "佐世保線",
+        "三河内",
+        "大塔"
+      ],
+      [
+        "小田急電鉄",
+        "江ノ島線",
+        "藤沢本町",
+        "本鵠沼"
+      ],
+      [
+        "西武鉄道",
+        "池袋線",
+        "東飯能",
+        "元加治"
+      ],
+      [
+        "東武鉄道",
+        "野田線",
+        "新柏",
+        "豊四季"
+      ],
+      [
+        "東武鉄道",
+        "伊勢崎線",
+        "押上",
+        "とうきょうスカイツリー"
+      ],
+      [
+        "名古屋鉄道",
+        "三河線",
+        "重原",
+        "三河知立"
+      ],
+      [
+        "養老鉄道",
+        "養老線",
+        "西大垣",
+        "室"
+      ],
+      [
+        "東日本旅客鉄道",
+        "磐越西線",
+        "広田",
+        "堂島"
+      ],
+      [
+        "松浦鉄道",
+        "西九州線",
+        "東山代",
+        "川東"
+      ],
+      [
+        "西日本旅客鉄道",
+        "山陰線",
+        "仙崎",
+        "長門三隅"
+      ],
+      [
+        "東日本旅客鉄道",
+        "水郡線",
+        "常陸鴻巣",
+        "南酒出"
+      ],
+      [
+        "東日本旅客鉄道",
+        "成田線",
+        "久住",
+        "空港第2ビル"
+      ],
+      [
+        "東日本旅客鉄道",
+        "成田線",
+        "下総松崎",
+        "空港第2ビル"
+      ],
+      [
+        "東日本旅客鉄道",
+        "成田線",
+        "下総松崎",
+        "久住"
+      ],
+      [
+        "東日本旅客鉄道",
+        "総武線",
+        "浅草橋",
+        "馬喰町"
+      ],
+      [
+        "東日本旅客鉄道",
+        "中央線",
+        "川岸",
+        "みどり湖"
+      ],
+      [
+        "東日本旅客鉄道",
+        "中央線",
+        "小野",
+        "みどり湖"
+      ],
+      [
+        "東日本旅客鉄道",
+        "東海道線",
+        "新川崎",
+        "川崎"
+      ],
+      [
+        "東日本旅客鉄道",
+        "東海道線",
+        "大井町",
+        "西大井"
+      ],
+      [
+        "東日本旅客鉄道",
+        "東北線",
+        "鶯谷",
+        "尾久"
+      ],
+      [
+        "東日本旅客鉄道",
+        "東北線",
+        "王子",
+        "尾久"
+      ],
+      [
+        "東日本旅客鉄道",
+        "東北線",
+        "上中里",
+        "尾久"
+      ],
+      [
+        "東日本旅客鉄道",
+        "東北線",
+        "川口",
+        "北赤羽"
+      ],
+      [
+        "東日本旅客鉄道",
+        "武蔵野線",
+        "武蔵浦和",
+        "与野"
+      ],
+      [
+        "東日本旅客鉄道",
+        "武蔵野線",
+        "西浦和",
+        "与野"
+      ],
+      [
+        "北海道旅客鉄道",
+        "室蘭線",
+        "本輪西",
+        "輪西"
+      ],
+      [
+        "九州旅客鉄道",
+        "肥薩線",
+        "矢岳",
+        "人吉"
+      ]
+    ]
+  },
+  "join": [
+    [
+      "東日本旅客鉄道",
+      "東北線",
+      "尾久",
+      "赤羽"
+    ]
+  ],
+  "aliases": {
+    "東京都": {
+      "荒川線": [
+        "都電荒川線",
+        "東京さくらトラム"
+      ]
+    },
+    "東武鉄道": {
+      "伊勢崎線": [
+        "東武スカイツリーライン",
+        "スカイツリーライン"
+      ],
+      "野田線": [
+        "アーバンパークライン",
+        "東武アーバンパークライン"
+      ],
+      "東上本線": [
+        "東上線"
+      ]
+    },
+    "西日本旅客鉄道": {
+      "片町線": [
+        "学研都市線"
+      ],
+      "桜島線": [
+        "JRゆめ咲線",
+        "ゆめ咲線"
+      ],
+      "桜井線": [
+        "万葉まほろば線"
+      ],
+      "吉備線": [
+        "桃太郎線"
+      ],
+      "越美北線": [
+        "九頭竜線"
+      ]
+    },
+    "北海道旅客鉄道": {
+      "札沼線": [
+        "学園都市線"
+      ]
+    },
+    "京成電鉄": {
+      "成田空港線": [
+        "成田スカイアクセス線"
+      ]
+    },
+    "横浜市": {
+      "4号線": [
+        "グリーンライン"
+      ]
+    },
+    "南海電気鉄道": {
+      "泉北線": [
+        "泉北高速鉄道線"
+      ]
+    },
+    "名古屋ガイドウェイバス": {
+      "ガイドウェイバス志段味線": [
+        "ゆとりーとライン"
+      ]
+    }
+  },
+  "notes": {
+    "北海道旅客鉄道 海峡線": "Carries freight and the Hokkaido Shinkansen. There are no regular local passenger trains.",
+    "西日本旅客鉄道 博多南線": "Shinkansen tracks and trains, sold as a conventional limited express."
+  },
+  "longtermChecked": "2026-12-27, against a list dated 2026-12-05"
+}
