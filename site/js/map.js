@@ -69,8 +69,9 @@ export class RailMap {
   fitKm(b, max = 25) {
     if (!this.w) { this.pending = b; return; }
     const pad = Math.min(50, this.w * .06), w = Math.max(b[2] - b[0], .5), h = Math.max(b[3] - b[1], .5);
-    const k = Math.min((this.w - pad * 2) / w, (this.h - pad * 2) / h, max);
-    this.go(k, this.w / 2 - k * (b[0] + b[2]) / 2, this.h / 2 - k * (b[1] + b[3]) / 2);
+    const L = this.il || 0, B = this.ib || 0; // covered by the panel: left on a desktop, bottom on a phone
+    const k = Math.min((this.w - L - pad * 2) / w, (this.h - B - pad * 2) / h, max);
+    this.go(k, (this.w + L) / 2 - k * (b[0] + b[2]) / 2, (this.h - B) / 2 - k * (b[1] + b[3]) / 2);
   }
   go(k, x, y) {
     cancelAnimationFrame(this.an);
@@ -84,7 +85,7 @@ export class RailMap {
     };
     this.an = requestAnimationFrame(step);
   }
-  zoom(f, px = this.w / 2, py = this.h / 2) { cancelAnimationFrame(this.an); const k = Math.max(.12, Math.min(120, this.k * f)); f = k / this.k; this.x = px - (px - this.x) * f; this.y = py - (py - this.y) * f; this.k = k; this.draw(); }
+  zoom(f, px = (this.w + (this.il || 0)) / 2, py = (this.h - (this.ib || 0)) / 2) { cancelAnimationFrame(this.an); const k = Math.max(.12, Math.min(120, this.k * f)); f = k / this.k; this.x = px - (px - this.x) * f; this.y = py - (py - this.y) * f; this.k = k; this.draw(); }
   home() { this.fit(JAPAN); }
   focusLine(id) { const m = this.lines.find(m => m.l.i === id); if (m && m.parts.length) this.fitKm(m.b); }
   focusStation(i) { const p = this.st[i]; if (p) this.fitKm([p[0] - 6, p[1] - 6, p[0] + 6, p[1] + 6]); }

@@ -14,6 +14,7 @@ const TYPE = { shinkansen: 'Shinkansen', jr: 'JR conventional', private: 'Privat
 const store = { get: () => { try { return JSON.parse(localStorage.jtFav || '[]'); } catch { return []; } }, set: v => { try { localStorage.jtFav = JSON.stringify(v); } catch { } } };
 let fav = new Set(store.get()), N, S = { lines: {} }, G, map, near = null;
 const f = { q: '', region: '', type: '', level: '' };
+let home = ''; // search text on the status page
 
 const get = async (n, opt) => { const r = await fetch(`data/${n}.json`, opt); if (!r.ok) throw Error(n + ' ' + r.status); return r.json(); };
 const live = l => S.lines[l.i]?.s || 'nofeed';
@@ -44,15 +45,17 @@ const views = {
     const hit = N.lines.filter(l => [...BAD, 'notice'].includes(live(l))).sort(bySev), lt = N.lines.filter(l => l.lt);
     const groups = N.regions.map((r, i) => [r, hit.filter(l => l.r[0] === i)]).filter(g => g[1].length);
     return `<h1>${!fed ? 'Live status is not available' : bad ? `${plural(bad, 'line')} disrupted today` : 'No disruption reported today'}</h1>
-    <p>${fed ? `Live status covers ${fed} of ${N.lines.length} lines. The other ${blind} have no open data feed, so they are shown as “No live feed” with a link to the operator.` : `All ${N.lines.length} lines are listed, but no live source could be read.`}${lt.length ? ` ${lt.length} lines also have sections closed long term.` : ''}</p>
     ${age() > 90 && age() < Infinity ? `<p class="warn">This status was last checked ${ago(S.generatedAt)}. Check the operator before you travel.</p>` : ''}
+    <input id="hq" type="search" value="${esc(home)}" aria-label="Find a line or station" placeholder="Find a line or station" autocomplete="off"><div id="hout" aria-live="polite">${findAll(home)}</div>
+    <div id="hrest"${home ? ' hidden' : ''}>${groups.map(([r, ls]) => `<h2>${esc(r)}</h2><ul class="list">${ls.map(l => row(l)).join('')}</ul>`).join('')}
+    ${S.other?.length ? `<h2>Other reports</h2><ul class="list">${S.other.map(o => `<li><span class="row"><span class="nm"><b lang="ja">${esc(o.ja)}</b></span>${badge(o.s)}<span class="sub">${esc(o.en)}</span></span></li>`).join('')}</ul>` : ''}
+    ${mine.length ? `<h2>My lines</h2><ul class="list">${mine.map(l => row(l)).join('')}</ul>` : ''}
+    <h2>All ${N.lines.length} lines</h2>
     <div class="bar" role="img" aria-label="${KEYS.map(k => LV[k][0] + ' ' + c[k]).join(', ')}">${KEYS.map(k => c[k] ? `<i class="${k}" style="flex-grow:${c[k]}"></i>` : '').join('')}</div>
     <div class="keys">${KEYS.map(k => `<button data-level="${k}" title="${LV[k][1]}">${badge(k)}<b>${c[k]}</b></button>`).join('')}</div>
-    ${mine.length ? `<h2>My lines</h2><ul class="list">${mine.map(l => row(l)).join('')}</ul>` : ''}
-    ${groups.map(([r, ls]) => `<h2>${esc(r)}</h2><ul class="list">${ls.map(l => row(l)).join('')}</ul>`).join('')}
-    ${S.other?.length ? `<h2>Other reports</h2><ul class="list">${S.other.map(o => `<li><span class="row"><span class="nm"><b lang="ja">${esc(o.ja)}</b></span>${badge(o.s)}<span class="sub">${esc(o.en)}</span></span></li>`).join('')}</ul>` : ''}
+    <p class="hint">${fed ? `Live status covers ${fed} of ${N.lines.length} lines. The other ${blind} have no open data feed, so they are shown as “No live feed” with a link to the operator.` : 'No live source could be read, so no line has a live status.'}</p>
     ${lt.length ? `<h2>Closed long term</h2><p>Sections shut for months or years after disaster damage. These are separate from today's live status.</p><ul class="list">${lt.sort((a, b) => a.n.localeCompare(b.n)).map(l => row(l, esc(l.lt.sec))).join('')}</ul>` : ''}
-    ${mine.length ? '' : '<p class="hint">Open any line and choose “Follow” to keep it at the top of this page.</p>'}`;
+    ${mine.length ? '' : '<p class="hint">Open any line and choose “Follow” to keep it on this page.</p>'}</div>`;
   },
   lines: () => {
     const o = (v, t, c) => `<option value="${v}"${String(c) === String(v) ? ' selected' : ''}>${t}</option>`;
@@ -114,11 +117,16 @@ function findSt(q, n = 30) {
   return o.sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, n).map(x => x[2]);
 }
 const near5 = p => N.st.map((s, i) => [i, dist(p, s)]).sort((a, b) => a[1] - b[1]).slice(0, 12);
-function stationList(q) {
+function stationList(q, n) {
   const li = (i, d) => { const ls = N.at[i].map(j => N.lines[j]), w = [...ls].sort(bySev)[0]; return `<li><a class="row" href="#/station/${i}"><span class="nm"><b>${esc(en(st(i)))}</b><small lang="ja">${esc(st(i)[0])}</small></span>${BAD.includes(level(w)) ? badge(level(w)) : ''}<span class="sub">${esc(N.prefs[st(i)[4]] || '')}${d != null ? `, ${d.toFixed(1)} km away` : ''} · ${ls.slice(0, 3).map(l => esc(l.n)).join(', ')}${ls.length > 3 ? ` +${ls.length - 3}` : ''}</span></a></li>`; };
-  if (q) { const r = findSt(q); return r.length ? `<ul class="list">${r.map(i => li(i)).join('')}</ul>` : '<p>No station matches that name.</p>'; }
+  if (q) { const r = findSt(q, n); return r.length ? `<ul class="list">${r.map(i => li(i)).join('')}</ul>` : '<p>No station matches that name.</p>'; }
   if (near) return `<h2>Near you</h2><ul class="list">${near.map(([i, d]) => li(i, d)).join('')}</ul>`;
   return `<h2>Biggest interchanges</h2><ul class="list">${N.rank.slice(0, 20).map(i => li(i)).join('')}</ul>`;
+}
+function findAll(v) {
+  const q = fold(v); if (!q) return '';
+  const first = l => +fold(l.n).startsWith(q), ls = N.lines.filter(l => l.key.includes(q)).sort((a, b) => first(b) - first(a) || bySev(a, b)).slice(0, 8);
+  return (ls.length ? `<h2>Lines</h2><ul class="list">${ls.map(l => row(l)).join('')}</ul>` : '') + (findSt(v, 1).length ? `<h2>Stations</h2>${stationList(v, 8)}` : '') || '<p>No line or station matches. Try a shorter name.</p>';
 }
 function routes(a, b) {
   if (a === b) return '<p>Choose two different stations.</p>';
@@ -146,11 +154,22 @@ function render(keep) {
 }
 const fitTrip = () => { const p = map.trip.map(i => map.st[i]); map.fitKm([Math.min(...p.map(q => q[0])), Math.min(...p.map(q => q[1])), Math.max(...p.map(q => q[0])), Math.max(...p.map(q => q[1]))]); };
 
+// The panel floats over the map, so tell the map which part of it is covered.
+const phone = matchMedia('(max-width:820px)');
+function inset() {
+  const m = $('#map').getBoundingClientRect(), p = $('#panel').getBoundingClientRect();
+  map.il = phone.matches ? 0 : p.right - m.left; map.ib = phone.matches ? m.height * .42 + 44 : 0;
+}
+function sheet(open) {
+  document.body.classList.toggle('tall', open); const b = $('#sheet');
+  b.textContent = open ? 'Show the map' : 'Show more of the list'; b.setAttribute('aria-expanded', open);
+}
 function events() {
   const p = $('#panel');
   addEventListener('hashchange', () => { render(); p.focus({ preventScroll: true }); });
   p.addEventListener('input', e => {
     const t = e.target;
+    if (t.id === 'hq') { home = t.value.trim(); $('#hout').innerHTML = findAll(home); $('#hrest').hidden = !!home; return; }
     if (t.id === 'lq') f.q = t.value; else if (t.id === 'fr') f.region = t.value; else if (t.id === 'ft') f.type = t.value; else if (t.id === 'fl') f.level = t.value;
     else if (t.id === 'sq') { $('#out').innerHTML = stationList(t.value.trim()); return; }
     else if (t.id === 'ra' || t.id === 'rb') return suggest(t); else return;
@@ -173,6 +192,14 @@ function events() {
   });
   $('#regions').innerHTML = '<button data-r="-1">Japan</button>' + REGIONS.map((r, i) => `<button data-r="${i}">${r[0]}</button>`).join('');
   $('#regions').addEventListener('click', e => { const r = e.target.dataset.r; if (r) r < 0 ? map.home() : map.fit(REGIONS[r][1]); });
+  const h = $('#sheet'); let y0 = 0, dragged = false;
+  h.onpointerdown = e => { y0 = e.clientY; dragged = false; h.setPointerCapture(e.pointerId); };
+  h.onpointerup = e => { const d = e.clientY - y0; if (Math.abs(d) > 24) { dragged = true; sheet(d < 0); } };
+  h.onclick = () => { if (!dragged) sheet(!document.body.classList.contains('tall')); dragged = false; };
+  p.addEventListener('focusin', e => { if (phone.matches && e.target.tagName === 'INPUT') sheet(true); }); // room for the keyboard
+  addEventListener('hashchange', () => sheet(false));
+  addEventListener('resize', inset);
+  phone.addEventListener('change', () => { sheet(false); inset(); map.resize(); if (map.sel) map.focusLine(map.sel); else if (map.pin != null) map.focusStation(map.pin); else if (map.trip) fitTrip(); else map.home(); });
   $('#in').onclick = () => map.zoom(1.6); $('#out-z').onclick = () => map.zoom(1 / 1.6);
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => map.theme());
   new MutationObserver(() => map.theme()).observe(document.documentElement, { attributeFilter: ['data-theme'] });
@@ -187,7 +214,7 @@ async function start() {
     onLine: l => location.hash = '#/line/' + encodeURIComponent(l.i), onStation: i => location.hash = '#/station/' + i,
     describe: h => h.line ? `${h.line.n}: ${LV[level(h.line)][0]}` : en(st(h.st)),
   });
-  map.level = level; map.live = live;
+  map.level = level; map.live = live; inset();
   const net = get('network'), geo = get('geo'); map.setBase(await get('base'));
   const [n, g, s] = await Promise.all([net, geo, get('status', { cache: 'no-cache' }).catch(() => ({ lines: {} }))]);
   S = s; N = n; N.at = N.st.map(() => []);

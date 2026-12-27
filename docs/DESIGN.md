@@ -2,7 +2,9 @@
 
 ## Idea
 
-One map that is always on screen, and one panel beside it that answers the question. On a phone the map sits above the panel.
+The map fills the page, and one floating card answers the question. On a phone the card becomes a sheet at the bottom that pulls up over the map. The map centres places in the part the card leaves clear.
+
+The status page puts today's affected lines first, under a search box for lines and stations, so they show on the first screen even on a phone.
 
 ```
 ┌ Japan Trains ─ Status  Lines  Stations  Route check  Operators  Guide ── checked 20:01 JST ┐
