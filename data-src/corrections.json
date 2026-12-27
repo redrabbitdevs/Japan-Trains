@@ -195,8 +195,8 @@
       "line": "美祢線",
       "from": "厚狭",
       "to": "長門市",
-      "why": "Heavy rain in summer 2023. The railway will not return: a bus rapid transit service is planned instead.",
-      "src": "https://en.wikipedia.org/wiki/Mine_Line"
+      "why": "Heavy rain in July 2023. The railway will not return: a bus rapid transit service is planned instead.",
+      "src": "https://tetsudokyogikai.net/column/suspended"
     },
     {
       "op": "九州旅客鉄道",
@@ -213,6 +213,14 @@
       "to": "夜明",
       "why": "Heavy rain in July 2017. Rail service has been replaced by the BRT Hikoboshi Line bus since August 2023.",
       "src": "https://en.wikipedia.org/wiki/Hitahikosan_Line"
+    },
+    {
+      "op": "阿佐海岸鉄道",
+      "line": "阿佐東線",
+      "from": "阿波海南",
+      "to": "甲浦",
+      "why": "All services have been cancelled since 16 October 2026 because of faults in all three dual-mode vehicles. No reopening date.",
+      "src": "https://tetsudokyogikai.net/column/suspended"
     }
   ],
   "cut": {
@@ -457,5 +465,6 @@
   "notes": {
     "北海道旅客鉄道 海峡線": "Carries freight and the Hokkaido Shinkansen. There are no regular local passenger trains.",
     "西日本旅客鉄道 博多南線": "Shinkansen tracks and trains, sold as a conventional limited express."
-  }
+  },
+  "longtermChecked": "2026-12-27, against a list dated 2026-12-05"
 }
