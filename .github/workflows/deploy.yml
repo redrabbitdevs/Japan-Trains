@@ -1,7 +1,7 @@
 name: Update status and deploy
 on:
   push: { branches: [main] }
-  schedule: [{ cron: "4-59/10 * * * *" }] # every 10 minutes; GitHub may run it late
+  schedule: [{ cron: "7-59/10 * * * *" }] # every 10 minutes; GitHub may run it late
   workflow_dispatch:
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: false }

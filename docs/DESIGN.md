@@ -55,3 +55,22 @@ Lambert conformal conic, standard parallels 33°N and 44°N, centred on 137°E. 
 
 - Route times are estimates from distance, not a timetable. Limited expresses are not modelled.
 - Service lists cover the main urban JR services, not every named train.
+
+## Operator status pages
+
+Some operators publish status on their website but not as an open feed. `scripts/operator-pages.mjs` reads a page only when all of these held on 27 December 2026:
+
+- the page answers automated requests, and robots.txt allows it
+- neither the status page nor the site's terms, where we found them, bar reuse of the status itself (many bar copying text and images, which we do not do)
+
+We keep the level, our own English wording and a link. The operator's text is never stored or shown. A page we cannot recognise gives "No live feed", never "Normal". This is our reading of each site, not legal advice; if an operator objects, delete its entry.
+
+Left out:
+
+| Reason | Operators |
+|---|---|
+| Status page or terms bar republishing or reusing the information | JR West, JR Central, JR Hokkaido, Osaka Metro, Fukuoka subway, Seibu, Keisei, Kintetsu, Keio, Odakyu, Keikyu, Meitetsu, Tsukuba Express, Yurikamome, Sanyo, Shintetsu, Nose, Eizan, Shizuoka Railway, Shonan Monorail, Aonami Line, Utsunomiya Light Rail, Joshin |
+| Refuses automated requests | JR East, JR Kyushu, Tokyo Metro, Tokyu, Keihan, Kobe subway, Aoimori Railway |
+| Site rules bar this kind of tool | Yahoo! Transit, tetsudo.com, Tosa Kuroshio Railway |
+
+Several of these publish through ODPT, so the `ODPT_KEY` may cover them properly.

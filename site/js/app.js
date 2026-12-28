@@ -70,7 +70,7 @@ const views = {
     const s = S.lines[id], k = level(l), op = N.ops[l.o], own = new Set(l.s.flat());
     return `<p class="crumb"><a href="#/lines">All lines</a></p><h1>${esc(l.n)}</h1><p class="ja" lang="ja">${esc(l.ja)}</p>
     <section class="now ${k}">${badge(k)}<p>${esc(s ? s.en : l.lt ? said(l) + '. No live feed for the rest of the line.' : `There is no open live feed for ${op.n}. Check with the operator before you travel.`)}</p>${s?.text && s.s !== 'normal' ? `<p lang="ja">${esc(s.text)}</p>` : ''}
-    ${s ? `<small>${esc(s.src)}, ${jst(s.at || S.generatedAt)} JST</small>` : ''}</section>
+    ${s ? `<small>${s.url ? `Read from the <a href="${url(s.url)}" target="_blank" rel="noopener">${esc(s.src)} status page</a>` : esc(s.src)}, ${jst(s.at || S.generatedAt)} JST</small>` : ''}</section>
     ${l.lt ? `<p class="warn"><b>Closed long term:</b> ${esc(l.lt.sec)}. ${esc(l.lt.why)} <a href="${url(l.lt.src)}" rel="noopener" target="_blank">Source</a></p>` : ''}
     <div class="acts"><button id="fav" data-id="${esc(id)}" aria-pressed="${fav.has(id)}">${fav.has(id) ? 'Following' : 'Follow'}</button><a class="btn" href="${url(opLink(op))}" rel="noopener" target="_blank">${op.u ? esc(op.n) + ' official site' : 'Find official status'}</a></div>
     <dl><dt>Operator</dt><dd><a href="#/operators/${esc(op.i)}">${esc(op.n)}</a></dd><dt>Type</dt><dd>${TYPE[l.t]}</dd><dt>Length</dt><dd>${l.km < 10 ? l.km.toFixed(1) : Math.round(l.km)} km of track route</dd><dt>Stations</dt><dd>${own.size}</dd><dt>Prefectures</dt><dd>${l.p.map(p => esc(N.prefs[p])).join(', ')}</dd></dl>
