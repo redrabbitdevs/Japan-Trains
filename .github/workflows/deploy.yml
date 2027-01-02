@@ -3,13 +3,13 @@ on:
   push: { branches: [main] }
   schedule: [{ cron: "7-59/10 * * * *" }] # every 10 minutes; GitHub may run it late
   workflow_dispatch:
-permissions: { contents: read, pages: write, id-token: write }
+permissions: { contents: read, pages: write, id-token: write, actions: read }
 concurrency: { group: pages, cancel-in-progress: false }
 jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    environment: { name: github-pages, url: "${{ steps.pages.outputs.page_url }}" }
+    environment: { name: github-pages, url: "${{ steps.retry.outputs.page_url || steps.pages.outputs.page_url }}" }
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -19,6 +19,23 @@ jobs:
       - run: node scripts/fetch-status.mjs
         env: { ODPT_KEY: "${{ secrets.ODPT_KEY }}" }
       - uses: actions/upload-pages-artifact@v5
-        with: { path: site }
+        with: { path: site, name: "github-pages-${{ github.run_attempt }}" }
+      # GitHub sometimes lists a new upload a few seconds late, and the deploy then finds nothing
+      # (actions/deploy-pages#451). Wait until it is listed and try once more; a second failure fails the run.
       - id: pages
+        continue-on-error: true
         uses: actions/deploy-pages@v5
+        with: { artifact_name: "github-pages-${{ github.run_attempt }}" }
+      - if: steps.pages.outcome == 'failure'
+        env: { GH_TOKEN: "${{ github.token }}", NAME: "github-pages-${{ github.run_attempt }}" }
+        run: |
+          for i in $(seq 18); do
+            sleep 5
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$NAME" --jq .total_count || echo 0)
+            if [ "$n" = 1 ]; then echo "Upload listed after $((i * 5)) s"; exit 0; fi
+          done
+          echo "::warning::Upload still not listed after 90 s"
+      - id: retry
+        if: steps.pages.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        with: { artifact_name: "github-pages-${{ github.run_attempt }}" }
